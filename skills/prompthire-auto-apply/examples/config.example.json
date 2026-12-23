@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "candidate": {
+    "fullName": "Alex Tan",
+    "email": "alex.tan@example.com",
+    "phone": "",
+    "linkedinUrl": "https://www.linkedin.com/in/example",
+    "portfolioUrl": "https://example.com",
+    "workAuthorization": "Authorized to work in Singapore",
+    "resumePath": "./resume.pdf",
+    "resumeTextPath": "./resume.txt"
+  },
+  "filters": {
+    "companies": [
+      {
+        "name": "Stripe",
+        "url": "https://boards.greenhouse.io/stripe"
+      },
+      {
+        "name": "OpenAI",
+        "url": "https://jobs.ashbyhq.com/openai"
+      },
+      {
+        "name": "Palantir",
+        "url": "https://jobs.lever.co/palantir"
+      },
+      {
+        "name": "NVIDIA",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
+      },
+      {
+        "name": "Grab",
+        "url": "https://jobs.smartrecruiters.com/Grab"
+      }
+    ],
+    "onlyFollowedCompanies": true,
+    "jobTitles": ["Software Engineer", "Machine Learning Engineer"],
+    "locations": ["Singapore", "Remote"],
+    "workplaces": ["remote", "hybrid", "onsite"],
+    "experienceLevels": ["mid", "senior"],
+    "minSalary": {
+      "amount": 10000,
+      "currency": "SGD",
+      "period": "monthly"
+    },
+    "includeUnlistedSalary": false,
+    "keywords": [],
+    "exclude": ["Intern", "Director"],
+    "maxAgeDays": 30
+  },
+  "schedule": {
+    "cadence": "weekdays",
+    "time": "09:00",
+    "timezone": "Asia/Singapore"
+  },
+  "apply": {
+    "allowAutoApply": false,
+    "mode": "draft_queue",
+    "webhookUrlEnv": "PROMPTHIRE_APPLY_WEBHOOK_URL",
+    "webhookSecretEnv": "PROMPTHIRE_APPLY_WEBHOOK_SECRET",
+    "resendApiKeyEnv": "RESEND_API_KEY",
+    "resendFromEmailEnv": "RESEND_FROM_EMAIL",
+    "maxApplicationsPerRun": 5,
+    "dailyCap": 10,
+    "minMatchScore": 55,
+    "statePath": "./state.json",
+    "queuePath": "./queue.json",
+    "coverNoteTemplate": ""
+  }
+}
