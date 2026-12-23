@@ -1,0 +1,14 @@
+# Never commit personal configuration, state, queued applications, resumes, or secrets
+config.json
+*.local.json
+state.json
+queue.json
+resumes/
+.env
+.env.*
+*.pdf
+*.docx
+*.doc
+node_modules/
+.DS_Store
+Thumbs.db
